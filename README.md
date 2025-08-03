@@ -51,30 +51,14 @@ Install MySQL and create a database (online)
 Download and add MySQL Connector/J to your classpath
 
 2. Steps to Run
-Clone this repository:
+Clone this repository: git clone https://github.com/amitrajput96/Online-Examination-System-.git
 
-bash
-Copy
-Edit
-git clone https://github.com/amitrajput96/Online-Examination-System-.git
-Navigate to the project folder and compile the main class:
+Navigate to the project folder and compile the main class: javac onlineExam.java
+Run the application: java onlineExam
 
-bash
-Copy
-Edit
-javac onlineExam.java
-Run the application:
-
-bash
-Copy
-Edit
-java onlineExam
 Future Enhancements
-
 Add user authentication and role-based access
-
 Generate performance analytics and reports
-
 Convert to a web-based or Spring Boot application
 
 
