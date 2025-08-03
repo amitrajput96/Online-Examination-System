@@ -1,0 +1,60 @@
+import javax.swing.*;
+import java.awt.*;
+import java.sql.*;
+class Result extends JPanel
+{
+	JLabel l,l2;
+	JButton b1;
+	DefaultTableModel model;
+Result()
+{
+setLayout(null);
+ Font f3=new Font("Arial",Font.BOLD,23);
+	setFont(f3);
+	Font f2=new Font("Arial",Font.BOLD,17);
+	setFont(f2);
+Color c=new Color(114,149,196);
+l=new JLabel("RESULT");
+    l.setBounds(400,10,230,40);
+	l.setFont(f3);
+	l.setForeground(Color.white);
+	add(l);
+	l2=new JLabel("Username :");
+    l2.setBounds(470,50,300,40);
+	l2.setFont(f2);
+	l2.setForeground(Color.white);
+	add(l2);
+String column[]={"S.NO","course","Total Q","Attempted Q","Correct Q","Wrong Q","Total Mark","Mark Obtained","Parcentage","time Taken"};
+model=new DefaultTableModel();
+model.setColumnIdentifiers(column);
+model.addRow(column);
+JTable t=new JTable(model);
+t.setBounds(40,60,400,400);
+t.setBackground(Color.black);
+JScrollPane j=new JScrollPane(t);
+j.setSize(900,570);
+j.setLocation(60,90);
+add(j);
+SwingConstants sc=new SwingConstants(){};
+        ImageIcon i= new ImageIcon("m5.png");//regis
+        b1=new JButton("BACK",i); 
+         b1.setBounds(950,500,150,70);
+         b1.setHorizontalTextPosition(sc.CENTER);
+         b1.setForeground(Color.gray);
+         b1.setOpaque(false);
+		 b1.setFont(f2);
+         b1.setContentAreaFilled(false);
+          b1.setBorderPainted(false);
+         add(b1);
+
+}
+public void paintComponent(Graphics g)
+{
+	ImageIcon m=new ImageIcon("a1.png");
+	Image i=m.getImage();
+	g.drawImage(i,0,0,this);
+}
+}
+
+
+
